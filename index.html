@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Show Alert Message</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div class="card">
+      <h1>Alert Dashboard</h1>
+      <p class="title">Click buttons to see different popup message</p>
+
+      <div class="buttons">
+        <button class="btn btn-hello" onclick="showHellowAlert()">Say Hello</button>
+        <button class="btn btn-how-are-you" onclick="showHowAreYouAlert()">How are you?</button>
+        <button class="btn custom-btn btn-full" onclick="showCustomAlert()">Custom alert with your name</button>
+        <button class="btn btn-name-prompt btn-full" onclick="askForName()">Ask for my name</button>
+        <button class="btn btn-confirm btn-full" onclick="showConfirmExample()">Confirm Dialog example</button>
+      </div>
+    </div>
+
+
+    <script src="./main.js"></script>
+  </body>
+</html>
